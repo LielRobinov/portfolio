@@ -26,7 +26,6 @@ nav{
     display: flex;
     align-items: center;
     justify-content:center;
-    gap: 50px;
     margin-top: 20px;
 }
 
@@ -63,16 +62,20 @@ span{
 }
 
 .liel_picture{
-    height: 700px;
-    margin-top: -140px;
+    /* height: 700px; */
+    /* width: 500px; */
+    margin-top: -100px;
     position: relative;
     z-index: 1;
 }
 
 .liel_picture img{
-    width: 600px;
+width: 100%;
+height: auto;
+background-color: #fdfdfd;
+border-radius: 500px;
+box-shadow: 0 0 20px rgba(59, 130, 246, 0.4); /* טשטוש בקצוות */
 }
-
 
 .hero_text h1{
 font-size: xx-large;
@@ -90,48 +93,82 @@ font-size: xx-large;
     transition: all 0.3s ease; /* מעבר חלק */
     box-shadow: 0 0 20px rgba(59, 130, 246, 0.4); /* טשטוש בקצוות */
 }
-/* .hero {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  min-height: 100%;
-  padding: 20px;
+/* כפתור המבורגר – ברירת מחדל מוסתרת */
+.menu-toggle {
+    display: none;
+    font-size: 28px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: rgb(10, 19, 118);
 }
 
-.hero-text {
-  flex: 1;
-  max-width: 600px;
+/* עיצוב לניווט בדסקטופ */
+.nav_links{
+    display: flex;
+    gap: 50px;
 }
 
-.hero-text h1 {
-  font-size: 3rem;
+/* התאמות למסכים קטנים */
+@media (max-width: 768px) {
+    .menu-toggle{
+        display: block;
+        margin-left: auto;
+    }
+
+    .nav_links{
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100px;
+        right: 0;
+        width: 200px;
+        padding: 20px;
+        box-shadow: 0 0 20px rgba(59, 130, 246, 0.4);
+        border-radius: 10px;
+    }
+
+    .nav_links.active {
+        display: flex;
+    }
+
+    nav {
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 20px;
+    }
+
+    .hero {
+        flex-direction: column;   /* במקום טקסט ותמונה בשורה - בערימה */
+        text-align: center;
+        padding: 20px;
+        margin: 0;
+    }
+
+    .hero_text h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero_text h3 {
+        font-size: 1rem;
+    }
+
+    .hero_text a {
+        display: inline-block;
+        /* margin-top: 15px; */
+        padding: 10px 18px;
+        font-size: 14px;
+    }
+
+    .liel_picture {
+        height: auto; 
+        margin-top: 2px;   
+    }
+
+    .liel_picture img {
+        max-width: 80%;   /* שהתמונה לא תשתלט על כל המסך */
+        height: auto;
+    }
 }
 
-.hero-text h1 span {
-  color: #3b82f6; 
-}
 
-.hero-text h2 {
-  background: #3b82f6;
-  display: inline-block;
-  padding: 5px 10px;
-  border-radius: 8px;
-  font-size: 1.2rem;
-}
-
-.hero-text p {
-  margin-top: 20px;
-  line-height: 1.6;
-  color: #1c243d;
-}
-
-.hero-image {
-  display: flex;
-  justify-content: flex-end;
-}
-
-.hero-image img {
-    height: 600px;
-    width: 100%;
-  border-radius: 20px;
-} */

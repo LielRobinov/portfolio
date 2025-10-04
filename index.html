@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Liel's portfolio</title>
     <link href="style.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
 <div class="background">
@@ -12,16 +13,25 @@
     <header class="continer">
         <nav>
             <span>LIEL'S PORTFOLIO</span>
+            <div class="nav_links">
             <a href="#aboutMe">ABOUT ME</a>
             <a href="#skills">SKILLS</a>
             <a href="#education">EDUCATION</a>
             <a href="#project">PROJECT</a>
             <a href="#contact">CONTACT</a>
+            </div>
+
+            <button class="menu-toggle" aria-label="Toggle menu" onclick="toggelMenu()">☰</button>
         </nav>
     </header>
 
     <main>
         <section id="aboutMe" class="hero">
+            
+        <div class="liel_picture">
+        <img src="images/Liel (1).png" alt="Liel">
+        </div>
+
         <div class="hero_text">
             <h3>Hello, I am</h3>
             <h1>Liel Robinov</h1>
@@ -29,9 +39,6 @@
             <a target="_blank" href="images/Resume - Liel Robinov.pdf">Resume</a>
         </div>
 
-        <div class="liel_picture">
-        <img src="images/Liel (1).png" alt="Liel">
-        </div>
 
         </section>
     </main>
@@ -39,6 +46,6 @@
 </div>
 
 
-
+    <script src="global.js"></script>
 </body>
 </html>
